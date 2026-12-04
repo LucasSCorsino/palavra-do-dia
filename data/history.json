@@ -328,5 +328,15 @@
       "verse_end": 22
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-04",
+    "reference": {
+      "book": "1tm",
+      "chapter": 6,
+      "verse_start": 6,
+      "verse_end": 8
+    },
+    "version": "NVI"
   }
 ]
