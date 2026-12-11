@@ -398,5 +398,15 @@
       "verse_end": 13
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-11",
+    "reference": {
+      "book": "ez",
+      "chapter": 18,
+      "verse_start": 31,
+      "verse_end": 32
+    },
+    "version": "NVI"
   }
 ]
