@@ -448,5 +448,15 @@
       "verse_end": 11
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-16",
+    "reference": {
+      "book": "mc",
+      "chapter": 10,
+      "verse_start": 43,
+      "verse_end": 45
+    },
+    "version": "NVI"
   }
 ]
