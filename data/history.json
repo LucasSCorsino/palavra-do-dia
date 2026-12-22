@@ -508,5 +508,15 @@
       "verse_end": 4
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-22",
+    "reference": {
+      "book": "dt",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 9
+    },
+    "version": "NVI"
   }
 ]
