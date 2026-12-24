@@ -528,5 +528,15 @@
       "verse_end": 24
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-24",
+    "reference": {
+      "book": "sl",
+      "chapter": 73,
+      "verse_start": 23,
+      "verse_end": 26
+    },
+    "version": "NVI"
   }
 ]
