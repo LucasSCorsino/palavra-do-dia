@@ -538,5 +538,15 @@
       "verse_end": 26
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-25",
+    "reference": {
+      "book": "os",
+      "chapter": 6,
+      "verse_start": 1,
+      "verse_end": 3
+    },
+    "version": "NVI"
   }
 ]
