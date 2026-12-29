@@ -578,5 +578,15 @@
       "verse_end": 24
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-29",
+    "reference": {
+      "book": "2sm",
+      "chapter": 22,
+      "verse_start": 31,
+      "verse_end": 33
+    },
+    "version": "NVI"
   }
 ]
