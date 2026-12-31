@@ -598,5 +598,15 @@
       "verse_end": 3
     },
     "version": "NVI"
+  },
+  {
+    "date": "2026-12-31",
+    "reference": {
+      "book": "zc",
+      "chapter": 7,
+      "verse_start": 9,
+      "verse_end": 10
+    },
+    "version": "NVI"
   }
 ]
